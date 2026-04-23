@@ -1,0 +1,83 @@
+body {
+  background: #f2f2f2;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+
+.card {
+  width: 300px;
+  background: #fff;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  overflow: hidden;
+}
+
+
+.top-section {
+  height: 100px;
+  background: linear-gradient(to right, #4e73df, #224abe);
+}
+
+
+.profile-img {
+  margin-top: -50px;
+}
+
+.profile-img img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  border: 5px solid white;
+}
+
+
+h2 {
+  margin: 10px 0 5px;
+}
+
+p {
+  color: rgb(27, 3, 3);
+  font-size: 14px;
+}
+
+
+.social-icons {
+  margin: 15px 0;
+}
+
+.social-icons a {
+  display: inline-flex;
+  margin: 0 5px;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  color: white;
+  text-decoration: none;
+  justify-content: center;
+  align-items: center;
+  font-size: 18px;
+}
+
+.social-icons a:nth-child(1) { background: #0077b5; }
+.social-icons a:nth-child(2) { background: #e1306c; }
+.social-icons a:nth-child(3) { background: #333; }
+
+/* Buttons */
+.buttons {
+  margin: 15px 0;
+}
+
+.buttons button {
+  padding: 10px 20px;
+  margin: 5px;
+  border: none;
+  border-radius: 20px;
+  background: #4e73df;
+  color: white;
+  cursor: pointer;
+}
